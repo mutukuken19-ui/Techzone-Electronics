@@ -1,0 +1,134 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: lightgray;
+    color: black;
+}
+
+header {
+    background: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+    nav a {
+        color: white;
+        margin: 0 10px;
+        text-decoration: none;
+    }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: blue;
+    color: white;
+}
+
+.btn {
+    display: inline-block;
+    background: orange;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.product {
+    background: white;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 15px;
+    text-align: center;
+    width: 250px;
+    box-shadow: 0 0 10px gray;
+}
+
+    .product img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+.cart table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+.cart th, .cart td {
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: center;
+}
+
+.checkout form,
+.form-section form {
+    background: white;
+    width: 90%;
+    max-width: 350px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.checkout input,
+.checkout select,
+.form-section input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button {
+    background: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    border-radius: 5px;
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product {
+        width: 90%;
+    }
+
+    .hero {
+        padding: 40px 10px;
+    }
+}
